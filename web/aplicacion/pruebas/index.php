@@ -43,5 +43,7 @@ function cuerpo()
     <a href="pruebaFichero.php">Escribir fichero</a>
     <br><br>
     <a href="pruebacookies-sesiones.php">Cookies</a>
+    <br><br>
+    <a href="prueba-bd.php">BD</a>
 <?php
 }
